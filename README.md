@@ -11,22 +11,22 @@ Based in Sydney. Background in business and running a study-abroad consultancy, 
 ## What I've built
 
 ### 🎯 Counsellor CRM · live, used daily
-An AI-first CRM for a study-abroad consultancy in Nepal. Drop in a chat screenshot or a passport, the AI fills in the details, a person confirms, and a reminder system makes sure no student waits for a reply.
-Next.js · TypeScript · Supabase · Claude API · WhatsApp Cloud API
+An AI-first CRM for a study-abroad consultancy in Nepal. Drop in a chat screenshot or a passport, the AI fills in the details, a person confirms, and a reminder system makes sure no student waits for a reply.  
+Next.js · TypeScript · Supabase · Claude API · WhatsApp Cloud API  
 → [Showcase](https://github.com/diwash-adh/counsellor-crm-showcase)
 
 ### 📦 Restock Run · working, used at work
-A phone app for restocking store walls. One photo, say what you need, and AI turns it into a pick list with a picture of each product.
-HTML/JS · Claude vision · cloud storage
+A phone app for restocking store walls. One photo, say what you need, and AI turns it into a pick list with a picture of each product.  
+HTML/JS · Claude vision · cloud storage  
 → [Showcase](https://github.com/diwash-adh/restock-run-showcase)
 
 ### 🧠 Personal Assistant · working prototype
-A Claude-based assistant that keeps what I tell it in one linked memory and plans my week into Google Calendar.
-Claude Projects · custom Claude skill · Google connectors
+A Claude-based assistant that keeps what I tell it in one linked memory and plans my week into Google Calendar.  
+Claude Projects · custom Claude skill · Google connectors  
 → [Showcase](https://github.com/diwash-adh/personal-assistant-showcase)
 
 ### 🌐 counselloredu.com · live
-The company website. Static site on Cloudflare Workers, built with Claude Code.
+The company website. Static site on Cloudflare Workers, built with Claude Code.  
 → [counselloredu.com](https://counselloredu.com)
 
 ---
