@@ -4,7 +4,7 @@ I build real tools that real teams use. I design the product, make the calls and
 
 Based in Sydney. Background in business and running a study-abroad consultancy, which is where most of my tools come from.
 
-**Since October 2026:** about 950 commits on a live CRM that a real team uses every day (code is private).
+
 
 ---
 
