@@ -11,7 +11,7 @@ Based in Sydney. Background in business and running a study-abroad consultancy, 
 ## What I've built
 
 ### 🎯 Counsellor CRM · live, used daily
-An AI-first CRM for a study-abroad consultancy in Nepal. Drop in a chat screenshot or a passport, the AI fills in the details, a person confirms, and a reminder system makes sure no student waits for a reply.  
+A CRM that tells staff what to do next. It reads every incoming message and email, matches it to the student, and puts the next step in front of the right person before it's late. Less training for new staff.  
 Next.js · TypeScript · Supabase · Claude API · WhatsApp Cloud API  
 → [Showcase](https://github.com/diwash-adh/counsellor-crm-showcase)
 
