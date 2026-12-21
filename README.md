@@ -1,6 +1,6 @@
 # Hi, I'm Diwash 👋
 
-I build real tools with AI. I'm not a trained developer. I work with **Claude Code**: I describe what's needed, Claude writes the code, and I test, decide and steer until it works for real people.
+I build real tools with AI, using **Claude Code**. I design the product, make the calls and test it until it works for real people.
 
 Based in Sydney. Background in business and running a study-abroad consultancy, which is where most of my tools come from.
 
