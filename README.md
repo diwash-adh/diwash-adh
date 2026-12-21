@@ -1,6 +1,6 @@
 # Hi, I'm Diwash 👋
 
-I build real tools with AI, using **Claude Code**. I design the product, make the calls and test it until it works for real people.
+I build real tools that real teams use. I design the product, make the calls and test it until it works.
 
 Based in Sydney. Background in business and running a study-abroad consultancy, which is where most of my tools come from.
 
@@ -21,12 +21,12 @@ HTML/JS · Claude vision · cloud storage
 → [Showcase](https://github.com/diwash-adh/restock-run-showcase)
 
 ### 🧠 Personal Assistant · working prototype
-A Claude-based assistant that keeps what I tell it in one linked memory and plans my week into Google Calendar.  
+An AI assistant that keeps what I tell it in one linked memory and plans my week into Google Calendar.  
 Claude Projects · custom Claude skill · Google connectors  
 → [Showcase](https://github.com/diwash-adh/personal-assistant-showcase)
 
 ### 🌐 counselloredu.com · live
-The company website. Static site on Cloudflare Workers, built with Claude Code.  
+The company website. Static site on Cloudflare Workers.  
 → [counselloredu.com](https://counselloredu.com)
 
 ---
@@ -41,5 +41,5 @@ The company website. Static site on Cloudflare Workers, built with Claude Code.
 
 ## How I work
 
-Plain-English specs → Claude asks questions → I decide → Claude builds → I test on demo data → it goes live.
-Every project keeps a brief (`CLAUDE.md`), a status file and a decisions log so work carries on across hundreds of sessions.
+Plain-English specs → questions → decision → build → test on demo data → live.
+Every project keeps a brief, a status file and a decisions log so work carries on across hundreds of sessions.
